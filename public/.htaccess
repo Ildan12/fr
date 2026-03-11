@@ -1,0 +1,4 @@
+git pull origin main
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule (.*) index.php?$1 [L,QSA]
